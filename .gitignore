@@ -1,0 +1,19 @@
+﻿# Donnees fournies (ne jamais versionner)
+data/
+kalpe_datasets/
+*.zip
+transactions_train.csv
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Modeles entraines (regeneres par script)
+ml/artifacts/
